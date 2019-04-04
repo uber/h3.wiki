@@ -1,5 +1,8 @@
 This document describes what the H3 project hopes to accomplish. The H3 project supports geospatial use cases at Uber, making it easy, correct, and efficient to analyze, model, and visualize spatial data. H3 also seeks to be part of a complete open source data analytics stack, from data indexing to visualization.
 
+[`P0`- `P2`]: Highest priority to lowest priority
+[`HelpWanted`]: Please consider [contributing](https://github.com/uber/h3/blob/master/CONTRIBUTING.md)!
+
 * **Visualization:** Integration with data visualization tools to make H3 indexed data easy to work with.
   * Better Kepler.gl integration, for example binning points to H3 hexagons [`P1`]
   * Better Deck.gl integration, for example instance rendering a grid layer. [`P1`]
