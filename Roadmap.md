@@ -7,8 +7,8 @@ This document describes what the H3 project hopes to accomplish. The H3 project 
 ***
 
 * **Visualization:** Integration with data visualization tools to make H3 indexed data easy to work with.
-  * Better Kepler.gl integration, for example binning points to H3 hexagons [`P1`]
-  * Better Deck.gl integration, for example instance rendering a grid layer. [`P1`]
+  * Better Kepler.gl integration, for example binning points to H3 hexagons ([uber/kepler.gl#394](https://github.com/uber/kepler.gl/issues/394)) [`P1`]
+  * Better Deck.gl integration, for example instance rendering a grid layer ([uber/deck.gl#2619](https://github.com/uber/deck.gl/issues/2619)) [`P1`]
 * **Website improvements:** https://uber.github.io/h3/
   * Rebuild website with `ocular-gatsby` [`P0`]
   * Better documentation: The documentation should have code examples, language switching for supported bindings, etc. [`P0`]
@@ -16,10 +16,10 @@ This document describes what the H3 project hopes to accomplish. The H3 project 
   * Improve the front page of the H3 documentation website. [`P1`]
   * Additional H3 exploration tools and examples [`P2`]
 * **Algorithms:** Improvements or additional algorithms built on the H3 grid system
-  * Improvements to H3 to local IJ algorithm (better and more consistent handling for deleted subsequences) [`Correctness`, `Feature`, `P1`]
-  * Improved implementation of the H3 line algorithm that follows great arcs [`Feature`, `P1`]
+  * Improvements to H3 to local IJ algorithm (better and more consistent handling for deleted subsequences - [#184](https://github.com/uber/h3/issues/184)) [`Correctness`, `Feature`, `P1`]
+  * Improved implementation of the H3 line algorithm that follows great arcs ([#195](https://github.com/uber/h3/issues/195)) [`Feature`, `P1`]
   * Improved implementation of h3SetToMultiPolygon using vertex mode [`Performance`, `Correctness`, `P1`]
-  * Improved implementation of polyfill using h3Line or other convex hull approach [`Performance`, `Correctness`, `P1`]
+  * Improved implementation of polyfill using h3Line or other convex hull approach ([#136](https://github.com/uber/h3/issues/136)) [`Performance`, `Correctness`, `P1`]
 * **Packaging:** Make H3 easy to install for all users
   * H3 available as a Debian package [`P2`]
   * H3 available as an Alpine Linux package [`P2`]
@@ -49,5 +49,5 @@ This document describes what the H3 project hopes to accomplish. The H3 project 
   * Static shape files in different formats, such as SHP, GeoJSON, or KML (within reasonable limits, e.g. coarse enough resolution - possibly another repo or a CDN) [`P2`]
   * A way for users to generate static shape files at a higher resolution [`P2`, `HelpWanted`] 
 * **H3 grid and indexing system**
-  * Representation of bidirectional edges between indexes [`P2`]
-  * Representation of vertices of indexes [`P1`]
+  * Representation of bidirectional edges between indexes ([#133](https://github.com/uber/h3/issues/133)) [`P2`]
+  * Representation of vertices of indexes ([#96](https://github.com/uber/h3/issues/96)) [`P1`]
