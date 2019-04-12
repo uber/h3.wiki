@@ -1,0 +1,4 @@
+Welcome to the H3 wiki!
+
+* H3 documentation may be found at https://uber.github.io/h3/
+* The [[Roadmap|project roadmap]] is on the wiki.
