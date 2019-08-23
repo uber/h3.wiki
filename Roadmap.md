@@ -6,11 +6,11 @@ This document describes what the H3 project hopes to accomplish. The H3 project 
 
 ***
 
-Some planned changes require breaking changes to the H3 API. The semantic versioning scheme used by H3 requires these changes to be a major version change. To reduce the number of times users of the library need to think about breaking changes, we plan to batch a number of breaking changes together in the 4.0.0 release. The H3 index structure is not planned to change in 4.0.0, and all index data will be forward and backwards compatible between the versions. Changes planned for the 4.0.0 release of H3 (#104):
+Some planned changes require breaking changes to the H3 API. The semantic versioning scheme used by H3 requires these changes to be a major version change. To reduce the number of times users of the library need to think about breaking changes, we plan to batch a number of breaking changes together in the 4.0.0 release. The H3 index structure is not planned to change in 4.0.0, and all index data will be forward and backwards compatible between the versions. Changes planned for the 4.0.0 release of H3 ([uber/h3#104](https://github.com/uber/h3/issues/104)):
 
-* Make naming of "k-ring"/neighborhood functions clearer and more consistent (#42)
-* Make naming of types clearer and more consistent (#259) 
-* Standardize the error handling approach in the C library (#216)
+* Make naming of "k-ring"/neighborhood functions clearer and more consistent ([uber/h3#42](https://github.com/uber/h3/issues/42))
+* Make naming of types clearer and more consistent ([uber/h3#259](https://github.com/uber/h3/issues/259)) 
+* Standardize the error handling approach in the C library ([uber/h3#216](https://github.com/uber/h3/issues/216))
 
 ***
 
